@@ -185,6 +185,10 @@ section {
   #books-films article section, #books-films article aside {
     width: 100%;
   }
+
+  #town article {
+    flex-direction: column;
+  }
 }
 
 /* partie livres et films */
@@ -209,6 +213,21 @@ section {
 }
 
 #books-films img {
+  border-radius: 3px;
+}
+
+/* partie ma ville */
+#town article {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+#town article p {
+  text-align: justify;
+}
+
+#town img {
   border-radius: 3px;
 }
 
