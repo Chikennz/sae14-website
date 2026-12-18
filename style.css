@@ -194,6 +194,11 @@ article p {
   text-align: center;
 }
 
+/* very small round corners on the covers and posters */
+#books img, #films img {
+  border-radius: 3px;
+}
+
 
 /* tables */
 table {
