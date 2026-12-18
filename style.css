@@ -116,6 +116,26 @@ section {
   margin-bottom: 30px;
 }
 
+/* partie accueil */
+#welcome #intro {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+#welcome-photo {
+  border-radius: 50%;
+  border: 3px solid #f3edd7;
+}
+
+#welcome #intro p {
+  text-align: justify;
+}
+
+#welcome #pages li {
+  margin-bottom: 10px;
+}
+
 /* partie cv */
 #cv {
   display: flex;
@@ -150,7 +170,7 @@ section {
     font-size: 3rem;
   }
 
-  #cv {
+  #cv, #welcome #intro {
     flex-direction: column;
   }
 
