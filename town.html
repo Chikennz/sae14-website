@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My town</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <!-- link to go back home, top right -->
+    <a href="index.html" id="home">Home</a>
+    <h1>Abou-Bakr Talajait</h1>
+    <p>First year student in BUT R&amp;T (Networks and Telecommunications) at IUT de V&eacute;lizy</p>
+  </header>
+
+  <!-- menu -->
+  <nav>
+    <ul id="menu">
+      <li><a href="index.html">My CV</a></li>
+      <li><a href="interests.html">My interests</a></li>
+      <li><a href="books.html">Books and films</a></li>
+      <li><a href="town.html">My town</a></li>
+      <li><a href="iut.html">The IUT</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>An introduction to my town</h2>
+
+    <!-- audio of 2 minutes max -->
+    <section id="audio">
+      <h3>Listen to my presentation</h3>
+      <audio controls>
+        <source src="audio/town.mp3" type="audio/mpeg">
+        Your browser can not play this audio.
+      </audio>
+    </section>
+
+    <!-- clickable image with 3 zones (map and area) -->
+    <section id="map">
+      <h3>Map of my town</h3>
+      <p>Click on the places on the image !</p>
+      <img src="images/town.jpg" alt="Map of my town" width="600" height="400" usemap="#townmap">
+      <map name="townmap">
+        <area shape="rect" coords="0,0,200,200" href="#park" alt="The park">
+        <area shape="rect" coords="200,0,400,200" href="#station" alt="The train station">
+        <area shape="circle" coords="500,300,80" href="#center" alt="The town center">
+      </map>
+    </section>
+
+    <!-- places in my town -->
+    <section id="park">
+      <h3>The park</h3>
+      <p>There is a big park where I go running with my friends.</p>
+    </section>
+
+    <section id="station">
+      <h3>The train station</h3>
+      <p>I take the train here every morning to go to the IUT.</p>
+    </section>
+
+    <section id="center">
+      <h3>The town center</h3>
+      <p>In the town center there are shops, restaurants and a cinema.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="#top" id="back-top">Back to top</a></p>
+    <p>SAE 14 - Abou-Bakr Talajait - 2026</p>
+  </footer>
+
+</body>
+</html>
