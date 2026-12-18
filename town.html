@@ -26,8 +26,14 @@
     </ul>
   </nav>
 
-  <main>
-    <h2>An introduction to my town</h2>
+  <main id="town">
+    <h2>An introduction to my town : Taza</h2>
+
+    <p>
+      Taza is my home town. It is in the north-east of Morocco, between the Rif mountains and the
+      Middle Atlas, on the road between Fès and Oujda. The old town, Taza El Fouqia, is on a hill,
+      and the new town is below.
+    </p>
 
     <!-- audio -->
     <section id="audio">
@@ -40,30 +46,57 @@
 
     <!-- image cliquable -->
     <section id="map">
-      <h3>Map of my town</h3>
-      <p>Click on the places on the image !</p>
-      <img src="images/town.jpg" alt="Map of my town" width="600" height="400" usemap="#townmap">
-      <map name="townmap">
-        <area shape="rect" coords="0,0,200,200" href="#park" alt="The park">
-        <area shape="rect" coords="200,0,400,200" href="#station" alt="The train station">
-        <area shape="circle" coords="500,300,80" href="#center" alt="The town center">
+      <h3>Map of Taza</h3>
+      <p>Click on the red crosses to discover my places !</p>
+      <img src="images/taza-map.webp" alt="Map of Taza with my favourite places" width="1000" height="708" usemap="#tazamap">
+      <map name="tazamap">
+        <area shape="circle" coords="272,396,28" href="#mosque" alt="The Great Mosque">
+        <area shape="circle" coords="279,459,28" href="#market" alt="The market of Taza El Fouqia">
+        <area shape="circle" coords="398,354,28" href="#square" alt="The square">
+        <area shape="circle" coords="546,80,28" href="#home-place" alt="My neighbourhood, Al Qods 3">
+        <area shape="circle" coords="724,159,28" href="#grandmother" alt="My grandmother's neighbourhood, Al Massira 2">
       </map>
     </section>
 
-    <!-- les lieux de ma ville -->
-    <section id="park">
-      <h3>The park</h3>
-      <p>There is a big park where I go running with my friends.</p>
+    <!-- les lieux -->
+    <section id="mosque">
+      <h3>The Great Mosque</h3>
+      <p>
+        The Great Mosque is in the old town. Inside, there is a huge chandelier. It is very old
+        and very beautiful, and I always look at it when I go there.
+      </p>
     </section>
 
-    <section id="station">
-      <h3>The train station</h3>
-      <p>I take the train here every morning to go to the IUT.</p>
+    <section id="market">
+      <h3>The market of Taza El Fouqia</h3>
+      <p>
+        In the old town there is a big market with small streets. You can find spices, fruit,
+        clothes and a lot of other things. There are always many people.
+      </p>
     </section>
 
-    <section id="center">
-      <h3>The town center</h3>
-      <p>In the town center there are shops, restaurants and a cinema.</p>
+    <section id="square">
+      <h3>The square</h3>
+      <p>
+        This square is in the middle of the town. In the evening, people meet here,
+        walk and drink a coffee with their friends.
+      </p>
+    </section>
+
+    <section id="home-place">
+      <h3>My neighbourhood : Al Qods 3</h3>
+      <p>
+        This is where my house is. When I am in Taza, I spend a lot of time here with my family
+        and my friends.
+      </p>
+    </section>
+
+    <section id="grandmother">
+      <h3>My grandmother's neighbourhood : Al Massira 2</h3>
+      <p>
+        My grandmother lives here. I visit her every time I come to Taza, and she always cooks
+        very good food for us.
+      </p>
     </section>
 
   </main>
