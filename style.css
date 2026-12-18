@@ -102,13 +102,10 @@ h2 {
 }
 
 h3 {
-  display: inline-block;
   color: #f3edd7;
   text-transform: uppercase;
   letter-spacing: 4px;
   font-weight: normal;
-  border-bottom: 1px solid #f3edd7;
-  padding-bottom: 5px;
 }
 
 h4 {
@@ -164,17 +161,40 @@ section {
   #cv aside, #cv-right {
     width: 100%;
   }
+
+  #books article, #films article {
+    flex-direction: column;
+  }
+
+  #books article section, #films article section,
+  #books article aside, #films article aside {
+    width: 100%;
+  }
 }
 
 /* books and films */
 article {
-  border-left: 2px solid #f3edd7;
-  padding-left: 20px;
   margin-bottom: 30px;
 }
 
 article p {
   text-align: justify;
+}
+
+/* text on the left and images on the right */
+#books article, #films article {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+#books article section, #films article section {
+  width: 55%;
+}
+
+#books article aside, #films article aside {
+  width: 45%;
+  text-align: center;
 }
 
 article img {
