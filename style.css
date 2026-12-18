@@ -42,7 +42,7 @@ header p {
   background-color: #f3edd7;
   color: #1c1b17;
   text-decoration: none;
-  border-radius: 20px;
+  border-radius: 0;
   transition: background-color 0.3s ease;
 }
 
@@ -50,7 +50,7 @@ header p {
   background-color: #c9c1a5;
 }
 
-/* the menu with round buttons */
+/* the menu with square buttons */
 nav {
   text-align: center;
   padding: 10px;
@@ -74,7 +74,7 @@ nav {
   color: #f3edd7;
   text-decoration: none;
   border: 1px solid #f3edd7;
-  border-radius: 20px;
+  border-radius: 0;
   transition: background-color 0.3s ease;
 }
 
@@ -224,7 +224,7 @@ footer a {
   display: inline-block;
   padding: 6px 20px;
   border: 1px solid #f3edd7;
-  border-radius: 20px;
+  border-radius: 0;
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 2px;
