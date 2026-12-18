@@ -42,7 +42,6 @@ header p {
   background-color: #f3edd7;
   color: #1c1b17;
   text-decoration: none;
-  border-radius: 0;
   transition: background-color 0.3s ease;
 }
 
@@ -74,7 +73,6 @@ nav {
   color: #f3edd7;
   text-decoration: none;
   border: 1px solid #f3edd7;
-  border-radius: 0;
   transition: background-color 0.3s ease;
 }
 
@@ -130,7 +128,6 @@ section {
   background-color: #2a2823;
   width: 33%;
   padding: 30px;
-  border-radius: 12px;
   box-sizing: border-box;
 }
 
@@ -197,9 +194,6 @@ article p {
   text-align: center;
 }
 
-article img {
-  border-radius: 8px;
-}
 
 /* tables */
 table {
@@ -244,7 +238,6 @@ footer a {
   display: inline-block;
   padding: 6px 20px;
   border: 1px solid #f3edd7;
-  border-radius: 0;
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 2px;
