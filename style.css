@@ -1,7 +1,6 @@
-/* style for all the pages of my website */
-/* dark and elegant style : dark background, cream text, serif font */
+/* css pour tout le site */
 
-/* the whole page */
+/* toute la page */
 body {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
@@ -11,7 +10,7 @@ body {
   margin: 0;
 }
 
-/* top of the page : big name like a title of a book */
+/* haut de la page */
 header {
   background-color: #1c1b17;
   text-align: center;
@@ -33,7 +32,7 @@ header p {
   margin: 10px 0 0 0;
 }
 
-/* home link in the top right corner */
+/* bouton accueil */
 #home {
   position: absolute;
   top: 20px;
@@ -49,7 +48,7 @@ header p {
   background-color: #c9c1a5;
 }
 
-/* the menu with square buttons */
+/* menu */
 nav {
   text-align: center;
   padding: 10px;
@@ -85,7 +84,7 @@ nav {
   outline: 2px solid #c9c1a5;
 }
 
-/* the main content, large for a computer screen */
+/* contenu */
 main {
   max-width: 1200px;
   margin: 40px auto;
@@ -117,13 +116,13 @@ section {
   margin-bottom: 30px;
 }
 
-/* ===== cv page in 2 columns ===== */
+/* partie cv */
 #cv {
   display: flex;
   gap: 40px;
 }
 
-/* left column */
+/* colonne de gauche */
 #cv aside {
   background-color: #2a2823;
   width: 33%;
@@ -131,7 +130,7 @@ section {
   box-sizing: border-box;
 }
 
-/* round photo */
+/* photo ronde */
 #photo {
   display: block;
   margin: 0 auto;
@@ -139,13 +138,13 @@ section {
   border: 3px solid #f3edd7;
 }
 
-/* right column */
+/* colonne de droite */
 #cv-right {
   width: 64%;
   box-sizing: border-box;
 }
 
-/* on a small screen the 2 columns go one under the other */
+/* petit ecran (telephone) */
 @media (max-width: 768px) {
   h1 {
     font-size: 3rem;
@@ -159,48 +158,41 @@ section {
     width: 100%;
   }
 
-  #books article, #films article {
+  #books-films article {
     flex-direction: column;
   }
 
-  #books article section, #films article section,
-  #books article aside, #films article aside {
+  #books-films article section, #books-films article aside {
     width: 100%;
   }
 }
 
-/* books and films */
-article {
-  margin-bottom: 30px;
-}
-
-article p {
-  text-align: justify;
-}
-
-/* text on the left and images on the right */
-#books article, #films article {
+/* partie livres et films */
+#books-films article {
   display: flex;
   gap: 40px;
   align-items: center;
+  margin-bottom: 30px;
 }
 
-#books article section, #films article section {
+#books-films article section {
   width: 55%;
 }
 
-#books article aside, #films article aside {
+#books-films article p {
+  text-align: justify;
+}
+
+#books-films article aside {
   width: 45%;
   text-align: center;
 }
 
-/* very small round corners on the covers and posters */
-#books img, #films img {
+#books-films img {
   border-radius: 3px;
 }
 
-
-/* tables */
+/* tableau */
 table {
   border-collapse: collapse;
   width: 100%;
@@ -220,12 +212,12 @@ caption {
   margin-bottom: 5px;
 }
 
-/* links */
+/* liens */
 a {
   color: #f3edd7;
 }
 
-/* bottom of the page */
+/* bas de la page */
 footer {
   background-color: #12110e;
   color: #c9c1a5;
@@ -238,7 +230,7 @@ footer a {
   color: #f3edd7;
 }
 
-/* back to top link at the bottom */
+/* bouton retour en haut */
 #back-top {
   display: inline-block;
   padding: 6px 20px;
