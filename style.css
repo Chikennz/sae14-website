@@ -229,6 +229,10 @@ section {
   margin: 0 auto;
 }
 
+#video h3 {
+  text-align: center;
+}
+
 /* partie ma ville */
 /* carte au milieu */
 #map img {
