@@ -4,7 +4,7 @@
 body {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
-  line-height: 1.6;
+  line-height: 1.5;
   background-color: #1c1b17;
   color: #f3edd7;
   margin: 0;
@@ -92,14 +92,14 @@ nav {
 main {
   max-width: 1200px;
   width: 100%;
-  margin: 40px auto;
+  margin: 20px auto;
   padding: 0 40px;
   box-sizing: border-box;
   flex-grow: 1;
 }
 
 h2 {
-  font-size: 2.5rem;
+  font-size: 2rem;
   font-style: italic;
   font-weight: normal;
   color: #f3edd7;
@@ -120,7 +120,7 @@ h4 {
 }
 
 section {
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
 /* partie accueil */
@@ -203,7 +203,7 @@ section {
   display: flex;
   gap: 40px;
   align-items: center;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
 #books-films article section {
@@ -224,6 +224,16 @@ section {
 }
 
 /* partie ma ville */
+/* carte au milieu */
+#map img {
+  display: block;
+  margin: 0 auto;
+}
+
+#map p {
+  text-align: center;
+}
+
 #town article {
   display: flex;
   gap: 40px;
@@ -268,8 +278,8 @@ footer {
   background-color: #12110e;
   color: #c9c1a5;
   text-align: center;
-  padding: 20px;
-  margin-top: 40px;
+  padding: 12px;
+  margin-top: 20px;
 }
 
 footer a {
