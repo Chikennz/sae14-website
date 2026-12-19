@@ -229,7 +229,7 @@ section {
   margin: 0 auto;
 }
 
-#video h3 {
+#video h3, #video p {
   text-align: center;
 }
 
