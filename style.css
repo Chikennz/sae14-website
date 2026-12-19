@@ -8,6 +8,10 @@ body {
   background-color: #1c1b17;
   color: #f3edd7;
   margin: 0;
+  /* pour que le footer reste en bas */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 /* haut de la page */
@@ -19,7 +23,7 @@ header {
 }
 
 h1 {
-  font-size: 3.5rem;
+  font-size: 3rem;
   font-style: italic;
   font-weight: normal;
   letter-spacing: 3px;
@@ -87,8 +91,11 @@ nav {
 /* contenu */
 main {
   max-width: 1200px;
+  width: 100%;
   margin: 40px auto;
   padding: 0 40px;
+  box-sizing: border-box;
+  flex-grow: 1;
 }
 
 h2 {
