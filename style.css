@@ -14,12 +14,12 @@ body {
 header {
   background-color: #1c1b17;
   text-align: center;
-  padding: 70px 30px 40px 30px;
+  padding: 40px 30px 20px 30px;
   position: relative;
 }
 
 h1 {
-  font-size: 5rem;
+  font-size: 3.5rem;
   font-style: italic;
   font-weight: normal;
   letter-spacing: 3px;
@@ -27,9 +27,9 @@ h1 {
 }
 
 header p {
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   color: #c9c1a5;
-  margin: 10px 0 0 0;
+  margin: 5px 0 0 0;
 }
 
 /* bouton accueil */
