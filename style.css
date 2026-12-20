@@ -143,14 +143,14 @@ section {
   margin-bottom: 10px;
 }
 
-/* partie cv */
-#cv {
+/* partie resume */
+#resume {
   display: flex;
   gap: 40px;
 }
 
 /* colonne de gauche */
-#cv aside {
+#resume aside {
   background-color: #2a2823;
   width: 33%;
   padding: 30px;
@@ -166,22 +166,22 @@ section {
 }
 
 /* colonne de droite */
-#cv-right {
+#resume-right {
   width: 64%;
   box-sizing: border-box;
 }
 
-/* petit ecran (telephone) */
+/* petit écran (téléphone) */
 @media (max-width: 768px) {
   h1 {
     font-size: 3rem;
   }
 
-  #cv, #welcome #intro {
+  #resume, #welcome #intro {
     flex-direction: column;
   }
 
-  #cv aside, #cv-right {
+  #resume aside, #resume-right {
     width: 100%;
   }
 
@@ -223,7 +223,7 @@ section {
   border-radius: 3px;
 }
 
-/* video au milieu */
+/* vidéo au milieu */
 #video video, #video iframe {
   display: block;
   margin: 0 auto;
