@@ -1,5 +1,3 @@
-/* css pour tout le site */
-
 /* toute la page */
 body {
   font-family: Georgia, "Times New Roman", serif;
@@ -143,7 +141,7 @@ section {
   margin-bottom: 10px;
 }
 
-/* partie resume */
+/* partie Cv */
 #resume {
   display: flex;
   gap: 40px;
